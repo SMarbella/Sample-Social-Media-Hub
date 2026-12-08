@@ -100,7 +100,7 @@ function HomePage() {
           className="space-y-4 text-center text-[15px] leading-relaxed text-foreground/85 animate-fade-up"
           style={{ animationDelay: "0.1s" }}
         >
-          <p className="font-display text-xl text-primary">Herzlich Willkommen an alle!</p>
+          <p className="font-display text-xl text-primary">Herzlich willkommen!</p>
           <p>
             English is my first language, but I do my best to sing in other languages.
           </p>
