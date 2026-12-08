@@ -102,8 +102,7 @@ function HomePage() {
         >
           <p className="font-display text-xl text-primary">Herzlich Willkommen an alle!</p>
           <p>
-            In a world of billions of searches, yours made me smile. Please subscribe to my
-            awesome Youtube channel! Thank you!
+            English is my first language, but I do my best to sing in other languages.
           </p>
           <p className="italic text-primary/80">
             I compose covers of traditional folk music from around the world. I collect historical
